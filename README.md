@@ -5,7 +5,7 @@ Cumplir los objetivos planteados en la formación de análisis y desarrollo de s
 ## Inicio Diciembre 2026
 Tener siempre presente que el mejor momento para empezar un nuevo proyecto o sueño, fue ayer y el segundo mejor momento es hoy.
 ## 🗂️ Estructura
-- [Apuntes SENA](sena/) apuntes por trimestre.
+- [Apuntes SENA](sena) apuntes por trimestre.
 - [Fundamentos](fundamentos/) lógica, matemáticas, algoritmos, etc.
 - [Poryectos](proyectos/) mis proyectos de portafolio.
 - [Diario](diario.md/) Los apuntes de los avances obtenidos día a día.
